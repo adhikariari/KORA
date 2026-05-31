@@ -183,6 +183,15 @@ Good first contribution types include:
 - CLI help wording
 
 If you are unsure whether a change expands the public surface, open an issue or discussion before implementing it.
+## No-Secrets Checklist
+
+Before submitting a documentation PR, confirm that:
+
+- No API keys are included.
+- No private or sensitive data is included.
+- No raw provider responses are included.
+- No proprietary datasets are referenced or shared.
+- No unsupported claims are introduced.
 
 ## Branch and PR workflow
 
