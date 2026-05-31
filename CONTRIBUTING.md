@@ -183,6 +183,7 @@ Good first contribution types include:
 - CLI help wording
 
 If you are unsure whether a change expands the public surface, open an issue or discussion before implementing it.
+
 ## No-Secrets Checklist
 
 Before submitting a documentation PR, confirm that:
